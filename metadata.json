@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ERP de Producción de Calzado",
+  "description": "Sistema ERP para la gestión, planificación y seguimiento de órdenes de producción de calzado, control de tallas y códigos de seguimiento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
